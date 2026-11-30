@@ -3,17 +3,17 @@
     {
       "repo": "uikit",
       "authored": 118,
-      "reviewed": 781
+      "reviewed": 783
     },
     {
       "repo": "charts",
       "authored": 151,
-      "reviewed": 359
+      "reviewed": 369
     },
     {
       "repo": "chartkit",
       "authored": 178,
-      "reviewed": 351
+      "reviewed": 354
     }
   ],
   "npmDownloads": {
@@ -67,8 +67,8 @@
         78069,
         95192,
         137250,
-        106412,
-        102355
+        111302,
+        111344
       ],
       "@gravity-ui/charts": [
         361,
@@ -93,8 +93,8 @@
         35858,
         39072,
         43479,
-        50908,
-        38260
+        53398,
+        42448
       ],
       "@gravity-ui/chartkit": [
         5430,
@@ -119,8 +119,8 @@
         36509,
         40500,
         42096,
-        48685,
-        34612
+        51034,
+        38311
       ]
     }
   }
