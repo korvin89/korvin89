@@ -2,13 +2,13 @@
   "authoredVsReviewed": [
     {
       "repo": "uikit",
-      "authored": 121,
-      "reviewed": 786
+      "authored": 123,
+      "reviewed": 790
     },
     {
       "repo": "charts",
       "authored": 151,
-      "reviewed": 382
+      "reviewed": 386
     },
     {
       "repo": "chartkit",
@@ -67,7 +67,7 @@
         95192,
         137250,
         111302,
-        111344,
+        129538,
         157722
       ],
       "@gravity-ui/charts": [
@@ -93,7 +93,7 @@
         39072,
         43479,
         53398,
-        42448,
+        47987,
         62913
       ],
       "@gravity-ui/chartkit": [
@@ -119,7 +119,7 @@
         40500,
         42096,
         51034,
-        38311,
+        43001,
         46895
       ]
     }
