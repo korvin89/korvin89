@@ -8,13 +8,6 @@ Senior software engineer at Yandex Cloud, 8 years on [DataLens](https://datalens
 - **[@gravity-ui/chartkit](https://github.com/gravity-ui/chartkit)** — author of the plugin-based renderer for multiple chart engines
 - **[@gravity-ui/uikit](https://github.com/gravity-ui/uikit)** — core contributor and reviewer of the React component library behind Yandex Cloud products
 
-**AI agent tooling**
-
-- Agent Skills for Gravity UI users and contributors, and project-specific skills for DataLens
-- **[notabene](https://github.com/korvin89/notabene)** — a tool for reviewing AI-written code
-- **[ajmo](https://github.com/korvin89/ajmo)** — a VS Code workbench for Claude Code agents
-- **[claude-skills](https://github.com/korvin89/claude-skills)** — my library of reusable Claude Code skills
-
 ----
 
 <picture>
