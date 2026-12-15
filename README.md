@@ -1,10 +1,19 @@
 ### Hi 👋, I'm Evgenii Alaev
 
-I'm a frontend engineer on the [DataLens](https://datalens.tech/) team. I wrote the charting libraries of [Gravity UI](https://gravity-ui.com/) and help maintain its component library.
+Senior software engineer at Yandex Cloud, 8 years on [DataLens](https://datalens.tech/): a BI platform for dashboards and data exploration, shipped as a cloud service and on-prem.
 
-- **[@gravity-ui/uikit](https://github.com/gravity-ui/uikit)** — core contributor and reviewer of the base React component library
-- **[@gravity-ui/charts](https://github.com/gravity-ui/charts)** — author of the React charting library that replaced Highcharts in DataLens · [docs](https://gravity-ui.github.io/charts/) · [playground](https://korvin89.github.io/charts-playground/)
-- **[@gravity-ui/chartkit](https://github.com/gravity-ui/chartkit)** — author of the plugin-based React component that renders charts from multiple charting libraries
+**Open source: [Gravity UI](https://gravity-ui.com/)**
+
+- **[@gravity-ui/charts](https://github.com/gravity-ui/charts)** — co-creator of the MIT-licensed React + D3 charting library that replaced Highcharts in DataLens and now renders 20M+ charts in production · [docs](https://gravity-ui.github.io/charts/) · [playground](https://korvin89.github.io/charts-playground/)
+- **[@gravity-ui/chartkit](https://github.com/gravity-ui/chartkit)** — author of the plugin-based renderer for multiple chart engines
+- **[@gravity-ui/uikit](https://github.com/gravity-ui/uikit)** — core contributor and reviewer of the React component library behind Yandex Cloud products
+
+**AI agent tooling**
+
+- Agent Skills for Gravity UI users and contributors, and project-specific skills for DataLens
+- **[notabene](https://github.com/korvin89/notabene)** — a tool for reviewing AI-written code
+- **[ajmo](https://github.com/korvin89/ajmo)** — a VS Code workbench for Claude Code agents
+- **[claude-skills](https://github.com/korvin89/claude-skills)** — my library of reusable Claude Code skills
 
 ----
 
